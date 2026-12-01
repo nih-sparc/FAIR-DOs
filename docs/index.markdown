@@ -63,6 +63,8 @@ Textbook: “Medical Physiology”, 3rd Edition, Boron & Boulpaep Eds (freely ac
 
 SPARC resources are freely available from the website [‘https://sparc.science’](https://sparc.science). Recommended and required reading will come from the online materials such as journal articles and e-textbooks freely available to all students at Case.
 
+Dr. Peter Hunter's SPARC Modeling School presentation, [The Physics of Physiology](https://360.articulate.com/review/content/a64a9242-b2f5-43b4-830f-a3cb72c8f44a/review), gives an overview of bond graph modeling as a unified framework for representing electrical, mechanical, fluid, and biochemical systems and how it can be used to represent biological transport systems.
+
 ### Learning objectives and Course Goals
 
 #### Module I: Lecture Program
