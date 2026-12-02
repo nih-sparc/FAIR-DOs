@@ -12,7 +12,7 @@ FAIR DOs (Findable, Accessible, Interoperable, Reusable: Development Of Simulati
 
     Mentored Research Program (2 credits): MF (2:00-2:50 PM)
 
-+ Full syllabus description: [PHOL 429 Syllabus - Tentative and subject to change](2027-Spring-PHOL429-SyllabusUpdated-20260723.pdf)
++ Full syllabus description: [PHOL 429 Syllabus - Tentative and subject to change](PHOL429-Syllabus-latest.pdf)
 + **Contact Course Director**
   + Fraser Moss, PhD ([fraser.moss@case.edu](mailto:fraser.moss@case.edu))
 + **Co-course Director**
