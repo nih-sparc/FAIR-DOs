@@ -57,7 +57,7 @@ The outcome of this reproducibility project will be submitted to an online repos
 
 There are no prerequisites for this course. This is a graduate-level class, and it is recommended that students have completed undergraduate-level biology, chemistry, mathematics, and physics courses appropriate for pre-medical or pre-dental programs.
 
-### Recommended and/or Required textbook(s) and/or other supplies
+### Recommended and/or Required textbook(s) and/or other resources
 
 Textbook: “Medical Physiology”, 3rd Edition, Boron & Boulpaep Eds (freely accessible online via ClinicalKey when students are connected to the Case network either on campus or via VPN).
 
